@@ -1,0 +1,111 @@
+{
+    "gameObjects": [
+        {
+            "name": "BACKGROUND",
+            "position": [ 0, 0 ],
+            "rotation": 0,
+            "scale": [ 0.4, 0.4 ],
+
+            "components": [
+                {
+                    "typeId": "SPRITE_COMPONENT",
+                    "serializedData": {
+                        "name": "background",
+                        "localPosition": [ 0, 0 ],
+                        "sprite": "background",
+                        "visible": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Player",
+            "position": [ 400, 300 ],
+            "rotation": 0,
+            "scale": [ 1, 1 ],
+
+            "components": [
+                {
+                    "typeId": "ANIMATION_COMPONENT",
+                    "serializedData": {
+                        "name": "playerIdle",
+                        "localPosition": [ 0, 0 ],
+                        "spriteSheet": "Data/Sprites/CharacterSpriteSheet.json",
+                        "loop": true
+                    }
+                },
+                {
+                    "typeId": "SPRITE_COMPONENT",
+                    "serializedData": {
+                        "name": "playerSprite",
+                        "localPosition": [ 0, 0 ],
+                        "sprite": "playerIdle_0",
+                        "visible": true
+                    }
+                },
+                {
+                    "typeId": "SPRITE_COMPONENT",
+                    "serializedData": {
+                        "name": "effect",
+                        "localPosition": [ 50, 0 ],
+                        "sprite": "slapEffect.png",
+                        "visible": true
+                    }
+                },
+                {
+                    "typeId": "PHYSICS_COMPONENT",
+                    "serializedData": {
+                        "name": "playerPhysics",
+                        "localPosition": [ 0, 0 ],
+                        "mass": 1.0,
+                        "shape": "circle",
+                        "radius": 30,
+                        "drag": 0.5
+                    }
+                },
+                {
+                    "typeId": "MOVEMENT_COMPONENT",
+                    "serializedData": {
+                        "name": "playerMovement",
+                        "localPosition": [ 0, 0 ],
+                        "speed": 150
+                    }
+                }
+            ]
+
+        },
+        {
+            "name": "HUD",
+            "position": [ 0, 0 ],
+            "rotation": 0,
+            "scale": [ 1, 1 ],
+
+            "components": [
+                {
+                    "typeId": "HUD_COMPONENT",
+                    "serializedData": {
+                        "name": "hud",
+                        "localPosition": [ 0, 0 ]
+
+                    }
+                }
+            ]
+        },
+        {
+            "name": "DebugDisplay",
+            "position": [ 0, 0 ],
+            "rotation": 0,
+            "scale": [ 1, 1 ],
+
+            "components": [
+                {
+                    "typeId": "DEBUG_DISPLAY",
+                    "serializedData": {
+                        "name": "debug_display",
+                        "localPosition": [ 0, 0 ]
+                    }
+                }
+            ]
+        }
+    ]
+}

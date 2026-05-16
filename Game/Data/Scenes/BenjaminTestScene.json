@@ -1,0 +1,187 @@
+{
+  "gameObjects": [
+    {
+      "name": "Player",
+      "position": [ 400, 300 ],
+      "rotation": 0,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "PHYSICS_COMPONENT",
+          "serializedData": {
+            "name": "playerPhysics",
+            "localPosition": [ 0, 0 ],
+            "mass": 1.0,
+            "shape": "circle",
+            "radius": 30,
+            "drag": 0.5
+          }
+        },
+        {
+          "typeId": "MOVEMENT_COMPONENT",
+          "serializedData": {
+            "name": "playerMovement",
+            "localPosition": [ 0, 0 ],
+            "speed": 150
+          }
+        },
+        {
+          "typeId": "SPRITE_COMPONENT",
+          "serializedData": {
+            "name": "playerSprite",
+            "localPosition": [ 0, 0 ],
+            "sprite": "playerIdle_0.png",
+            "visible": true
+          }
+        },
+        {
+          "typeId": "ANIMATION_COMPONENT",
+          "serializedData": {
+            "name": "playerIdle",
+            "localPosition": [ 0, 0 ],
+            "spriteSheet": "Data/Sprites/CharacterSpriteSheet.json",
+            "loop": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "EnemySpawner",
+      "position": [ 400, 300 ],
+      "rotation": 0,
+      "scale": [ 0.5, 0.5 ],
+      "components": []
+    },
+    {
+      "name": "HUD",
+      "position": [ 0, 0 ],
+      "rotation": 0,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "HUD_COMPONENT",
+          "serializedData": {
+            "name": "hud",
+            "localPosition": [ 0, 0 ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "BorderBottom",
+      "position": [ 400, -25 ],
+      "rotation": 0,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "PHYSICS_COMPONENT",
+          "serializedData": {
+            "name": "BorderBottomPhysics",
+            "localPosition": [ 0, 0 ],
+            "mass": 1.0,
+            "shape": "rectangle",
+            "size": [ 800, 50 ],
+            "collisionMask": "11000000",
+            "movable": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "BorderTop",
+      "position": [ 400, 825 ],
+      "rotation": 0,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "PHYSICS_COMPONENT",
+          "serializedData": {
+            "name": "BorderTopPhysics",
+            "localPosition": [ 0, 0 ],
+            "mass": 1.0,
+            "shape": "rectangle",
+            "size": [ 800, 50 ],
+            "collisionMask": "11000000",
+            "movable": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "BorderLeft",
+      "position": [ -25, 400 ],
+      "rotation": 90,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "PHYSICS_COMPONENT",
+          "serializedData": {
+            "name": "BorderLeftPhysics",
+            "localPosition": [ 0, 0 ],
+            "mass": 1.0,
+            "shape": "rectangle",
+            "size": [ 798, 50 ],
+            "collisionMask": "11000000",
+            "movable": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "BorderRight",
+      "position": [ 825, 400 ],
+      "rotation": 90,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "PHYSICS_COMPONENT",
+          "serializedData": {
+            "name": "BorderRightPhysics",
+            "localPosition": [ 0, 0 ],
+            "mass": 1.0,
+            "shape": "rectangle",
+            "size": [ 798, 50 ],
+            "collisionMask": "11000000",
+            "movable": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "BACKGROUND",
+      "position": [ 0, 0 ],
+      "rotation": 0,
+      "scale": [ 0.4, 0.4 ],
+      "components": [
+        {
+          "typeId": "SPRITE_COMPONENT",
+          "serializedData": {
+            "name": "background",
+            "localPosition": [ 0, 0 ],
+            "sprite": "background",
+            "visible": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "AudioPlayer",
+      "position": [ 0, 0 ],
+      "rotation": 0,
+      "scale": [ 1, 1 ],
+      "components": [
+        {
+          "typeId": "AUDIO_PLAYER_COMPONENT",
+          "serializedData": {
+            "name": "soundtrack",
+            "localPosition": [ 0, 0 ],
+            "filePath": "Data/Audio/soundtrack.wav",
+            "loops": -1,
+            "startInstant": true,
+            "volume": 10
+          }
+        }
+      ]
+    }
+  ]
+}

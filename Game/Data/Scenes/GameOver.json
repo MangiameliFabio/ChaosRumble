@@ -1,0 +1,19 @@
+{
+  "gameObjects": [
+    {
+      "name": "MainMenu",
+      "position": [ 0, 0 ],
+      "rotation": 0,
+      "scale": [ 0.4, 0.4 ],
+      "components": [
+        {
+          "typeId": "GAME_OVER_CONTROLLER",
+          "serializedData": {
+            "name": "gameOverController",
+            "localPosition": [ 0, 0 ]
+          }
+        }
+      ]
+    }
+  ]
+}
